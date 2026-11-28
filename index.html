@@ -4,28 +4,28 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
 <title>Employee Portal</title>
-<meta name="theme-color" content="#0e1730">
+<meta name="theme-color" content="#000000">
 <meta name="apple-mobile-web-app-title" content="Employee Portal">
-<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20180%20180%22%3E%3Crect%20width%3D%22180%22%20height%3D%22180%22%20rx%3D%2240%22%20fill%3D%22%2316213f%22/%3E%3Csvg%20x%3D%2226%22%20y%3D%2226%22%20width%3D%22128%22%20height%3D%22128%22%20viewBox%3D%220%200%20180%20180%22%3E%3Cpath%20d%3D%22M90%2040%20A50%2050%200%201%201%2046.7%2065%22%20fill%3D%22none%22%20stroke%3D%22%23d8b65a%22%20stroke-width%3D%2216%22%20stroke-linecap%3D%22round%22/%3E%3Ccircle%20cx%3D%2290%22%20cy%3D%2290%22%20r%3D%2211%22%20fill%3D%22%23eef1f7%22/%3E%3C/svg%3E%3C/svg%3E">
-<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20180%20180%22%3E%3Crect%20width%3D%22180%22%20height%3D%22180%22%20rx%3D%2240%22%20fill%3D%22%23111111%22/%3E%3Csvg%20x%3D%2226%22%20y%3D%2226%22%20width%3D%22128%22%20height%3D%22128%22%20viewBox%3D%220%200%20180%20180%22%3E%3Cpath%20d%3D%22M90%2040%20A50%2050%200%201%201%2046.7%2065%22%20fill%3D%22none%22%20stroke%3D%22%23d8b65a%22%20stroke-width%3D%2216%22%20stroke-linecap%3D%22round%22/%3E%3Ccircle%20cx%3D%2290%22%20cy%3D%2290%22%20r%3D%2211%22%20fill%3D%22%23eef1f7%22/%3E%3C/svg%3E%3C/svg%3E">
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
 <style>
   @import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500&display=swap');
 
   :root {
-    --navy: #0e1730;
-    --navy-mid: #16213f;
-    --navy-light: #2a375c;
+    --navy: #000000;
+    --navy-mid: #111111;
+    --navy-light: #2a2a2a;
     --gold: #d8b65a;
     --gold-light: #e6c878;
     --gold-pale: #f3e6bf;
     --white: #eef1f7;
     --off-white: #f6f6f3;
-    --text-muted: #a3acc2;
+    --text-muted: #a3a3a3;
     --danger: #ef6461;
     --success: #6fd6c8;
-    --border: #2a375c;
-    --surface: #16213f;
-    --surface-2: #1c2849;
+    --border: #2a2a2a;
+    --surface: #111111;
+    --surface-2: #1a1a1a;
   }
 
   * { margin: 0; padding: 0; box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
@@ -46,7 +46,7 @@
 
   /* SPLASH */
   #splash {
-    background: #0e1730;
+    background: #000000;
     align-items: center;
     justify-content: center;
     position: relative;
@@ -235,17 +235,17 @@
 
 
   /* ═══ WORKING SCREEN — minimal layout (v1.9) ═══ */
-  #working { background: #0e1730; font-family: 'IBM Plex Sans', 'IBM Plex Sans', sans-serif; color: #eef1f7; }
+  #working { background: #000000; font-family: 'IBM Plex Sans', 'IBM Plex Sans', sans-serif; color: #eef1f7; }
   .pw-header { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 18px 20px 6px; flex-shrink: 0; }
   .pw-who { min-width: 0; }
   .pw-name { font-size: 17px; font-weight: 600; color: #eef1f7; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-  .pw-date { font-size: 13px; color: #a3acc2; margin-top: 2px; }
+  .pw-date { font-size: 13px; color: #a3a3a3; margin-top: 2px; }
   .pw-head-actions { display: flex; gap: 8px; flex-shrink: 0; }
-  .pw-chip { height: 44px; padding: 0 14px; border-radius: 12px; border: 1px solid #2a375c; background: transparent; color: #d8b65a; font-family: inherit; font-size: 14px; display: flex; align-items: center; gap: 6px; cursor: pointer; }
-  .pw-icon-btn { width: 44px; height: 44px; border-radius: 12px; border: 1px solid #2a375c; background: transparent; display: flex; align-items: center; justify-content: center; cursor: pointer; }
+  .pw-chip { height: 44px; padding: 0 14px; border-radius: 12px; border: 1px solid #2a2a2a; background: transparent; color: #d8b65a; font-family: inherit; font-size: 14px; display: flex; align-items: center; gap: 6px; cursor: pointer; }
+  .pw-icon-btn { width: 44px; height: 44px; border-radius: 12px; border: 1px solid #2a2a2a; background: transparent; display: flex; align-items: center; justify-content: center; cursor: pointer; }
   .pw-chip:active, .pw-icon-btn:active, .pw-btn:active { transform: scale(0.97); }
   .pw-scroll { padding: 18px 20px 12px; }
-  .pw-label-row, .pw-section-label { display: flex; justify-content: space-between; align-items: center; font-size: 12px; letter-spacing: 1.2px; color: #a3acc2; margin-bottom: 12px; }
+  .pw-label-row, .pw-section-label { display: flex; justify-content: space-between; align-items: center; font-size: 12px; letter-spacing: 1.2px; color: #a3a3a3; margin-bottom: 12px; }
   .pw-section-label { margin-top: 26px; }
   .pw-live { display: inline-flex; align-items: center; gap: 6px; color: #6fd6c8; font-weight: 500; }
   .pw-live-dot { width: 7px; height: 7px; border-radius: 50%; background: currentColor; animation: pwPulse 2s ease-in-out infinite; }
@@ -253,12 +253,12 @@
   .pw-live.break .pw-live-dot { animation: none; }
   @keyframes pwPulse { 0%,100% { opacity: 1; } 50% { opacity: 0.35; } }
   .pw-digits { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
-  .pw-digit { background: #16213f; border-radius: 14px; padding: 16px 0 10px; display: flex; flex-direction: column; align-items: center; gap: 4px; }
+  .pw-digit { background: #111111; border-radius: 14px; padding: 16px 0 10px; display: flex; flex-direction: column; align-items: center; gap: 4px; }
   .pw-num { font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 44px; font-weight: 500; line-height: 1; color: #eef1f7; font-variant-numeric: tabular-nums; }
   .pw-num-accent { color: #d8b65a; }
-  .pw-unit { font-size: 11px; letter-spacing: 1px; color: #a3acc2; }
-  .pw-meta { display: flex; justify-content: space-between; font-size: 13px; color: #a3acc2; margin-top: 12px; }
-  .pw-break-card { margin-top: 16px; background: #16213f !important; border: 1px solid rgba(216,182,90,0.35) !important; border-radius: 14px !important; }
+  .pw-unit { font-size: 11px; letter-spacing: 1px; color: #a3a3a3; }
+  .pw-meta { display: flex; justify-content: space-between; font-size: 13px; color: #a3a3a3; margin-top: 12px; }
+  .pw-break-card { margin-top: 16px; background: #111111 !important; border: 1px solid rgba(216,182,90,0.35) !important; border-radius: 14px !important; }
   .pw-break-card .bt-label { color: #d8b65a; letter-spacing: 1.2px; text-transform: uppercase; font-size: 12px; }
   .pw-break-card .bt-time { font-family: 'IBM Plex Mono', monospace; color: #eef1f7; }
   .pw-tl-row { display: flex; gap: 14px; }
@@ -266,27 +266,27 @@
   .pw-tl-dot { width: 10px; height: 10px; border-radius: 50%; box-sizing: border-box; margin-top: 5px; flex-shrink: 0; }
   .pw-tl-dot.done { background: #6fd6c8; }
   .pw-tl-dot.active { border: 2px solid #d8b65a; }
-  .pw-tl-dot.muted { border: 2px solid #3a4870; }
-  .pw-tl-line { flex: 1; width: 2px; background: #2a375c; margin-top: 4px; }
+  .pw-tl-dot.muted { border: 2px solid #3a3a3a; }
+  .pw-tl-line { flex: 1; width: 2px; background: #2a2a2a; margin-top: 4px; }
   .pw-tl-body { flex: 1; min-width: 0; padding-bottom: 18px; display: flex; flex-direction: column; gap: 8px; }
   .pw-tl-row:last-child .pw-tl-body { padding-bottom: 0; }
   .pw-tl-top { display: flex; justify-content: space-between; gap: 10px; }
   .pw-tl-title { font-size: 15px; font-weight: 500; color: #eef1f7; overflow-wrap: anywhere; }
-  .pw-tl-sub { font-size: 13px; color: #a3acc2; margin-top: 2px; overflow-wrap: anywhere; }
-  .pw-tl-time { font-size: 13px; color: #a3acc2; white-space: nowrap; }
+  .pw-tl-sub { font-size: 13px; color: #a3a3a3; margin-top: 2px; overflow-wrap: anywhere; }
+  .pw-tl-time { font-size: 13px; color: #a3a3a3; white-space: nowrap; }
   .pw-link { background: none; border: none; padding: 4px 0; text-align: left; color: #d8b65a; font-family: inherit; font-size: 13px; cursor: pointer; align-self: flex-start; }
   .pw-assigned { margin-top: 24px; }
-  .pw-footer { flex-shrink: 0; padding: 12px 20px calc(14px + env(safe-area-inset-bottom)); background: #0e1730; border-top: 1px solid rgba(42,55,92,0.6); display: flex; flex-direction: column; align-items: center; gap: 4px; }
+  .pw-footer { flex-shrink: 0; padding: 12px 20px calc(14px + env(safe-area-inset-bottom)); background: #000000; border-top: 1px solid rgba(42,42,42,0.6); display: flex; flex-direction: column; align-items: center; gap: 4px; }
   .pw-actions { display: flex; gap: 10px; width: 100%; }
   .pw-btn { flex: 1; height: 54px; border-radius: 14px; font-family: inherit; font-size: 15px; cursor: pointer; transition: transform 0.1s; }
-  .pw-btn-ghost { border: 1px solid #2a375c; background: #16213f; color: #eef1f7; font-weight: 500; }
+  .pw-btn-ghost { border: 1px solid #2a2a2a; background: #111111; color: #eef1f7; font-weight: 500; }
   .pw-btn-ghost.on-break { border-color: #6fd6c8; color: #6fd6c8; }
   .pw-btn-gold { border: none; background: #d8b65a; color: #1a1606; font-weight: 600; }
-  .pw-link-muted { background: none; border: none; padding: 10px; color: #a3acc2; font-family: inherit; font-size: 13px; cursor: pointer; }
+  .pw-link-muted { background: none; border: none; padding: 10px; color: #a3a3a3; font-family: inherit; font-size: 13px; cursor: pointer; }
 
 
   /* ═══ CLOCK-IN SCREEN — minimal layout ═══ */
-  #clockin { --c-bg:#0e1730;--c-surface:#16213f;--c-line:#2a375c;--c-text:#eef1f7;--c-muted:#a3acc2;--c-accent:#d8b65a;--c-accent-ink:#1a1606;--c-ok:#6fd6c8;--c-ok-ink:#0e1730;--c-err:#ff8a80;--c-font:'IBM Plex Sans','IBM Plex Sans',sans-serif; background: var(--c-bg) !important; color: var(--c-text); font-family: var(--c-font); }
+  #clockin { --c-bg:#000000;--c-surface:#111111;--c-line:#2a2a2a;--c-text:#eef1f7;--c-muted:#a3a3a3;--c-accent:#d8b65a;--c-accent-ink:#1a1606;--c-ok:#6fd6c8;--c-ok-ink:#000000;--c-err:#ff8a80;--c-font:'IBM Plex Sans','IBM Plex Sans',sans-serif; background: var(--c-bg) !important; color: var(--c-text); font-family: var(--c-font); }
   .ci2-header { display: flex; align-items: center; justify-content: space-between; padding: 18px 24px 0; flex-shrink: 0; }
   .ci2-when { font-size: 13px; color: var(--c-muted); }
   .ci2-icon-btn { width: 44px; height: 44px; border-radius: 22px; border: 1px solid var(--c-line); background: var(--c-surface); color: var(--c-text); display: flex; align-items: center; justify-content: center; cursor: pointer; }
@@ -1219,141 +1219,141 @@
   .menu-item-badge.visible { display: inline-block; }
 
   /* ═══ v2.0.1 — unified minimal styling for all remaining screens ═══ */
-  body { font-family: 'IBM Plex Sans', sans-serif; background: #0e1730; color: #eef1f7; }
-  ::-webkit-scrollbar-thumb { background: #2a375c; }
+  body { font-family: 'IBM Plex Sans', sans-serif; background: #000000; color: #eef1f7; }
+  ::-webkit-scrollbar-thumb { background: #2a2a2a; }
 
   /* Sheets / modals */
-  .modal-overlay, .wn-modal-overlay, .ts-modal-overlay, .inbox-modal-overlay { background: rgba(5,9,20,0.7); backdrop-filter: blur(6px); }
-  .modal-box, .wn-modal-box, .ts-modal-box, .inbox-modal-box { background: #121c36; border: none; border-top: 1px solid #2a375c; border-radius: 24px 24px 0 0; box-shadow: 0 -20px 60px rgba(0,0,0,0.35); }
+  .modal-overlay, .wn-modal-overlay, .ts-modal-overlay, .inbox-modal-overlay { background: rgba(0,0,0,0.7); backdrop-filter: blur(6px); }
+  .modal-box, .wn-modal-box, .ts-modal-box, .inbox-modal-box { background: #0b0b0b; border: none; border-top: 1px solid #2a2a2a; border-radius: 24px 24px 0 0; box-shadow: 0 -20px 60px rgba(0,0,0,0.35); }
   .modal-box { padding: 14px 22px calc(28px + env(safe-area-inset-bottom)); }
-  .modal-handle, .wn-handle, .ts-handle, .inbox-handle { width: 36px; height: 4px; background: #2a375c; margin: 0 auto 18px; }
+  .modal-handle, .wn-handle, .ts-handle, .inbox-handle { width: 36px; height: 4px; background: #2a2a2a; margin: 0 auto 18px; }
   .modal-title, .wn-title, .ts-title, .inbox-title, .tnc-title { font-family: 'IBM Plex Sans', sans-serif; font-size: 22px; font-weight: 600; letter-spacing: -0.4px; color: #eef1f7; }
   .modal-title { margin-bottom: 18px; }
   .modal-title span, .ts-title span, .inbox-title span, .tnc-title span { color: inherit; }
   .wn-title span { color: inherit; }
-  .wn-head, .ts-modal-head, .inbox-head { border-bottom: 1px solid #2a375c; padding: 14px 22px 16px; }
-  .wn-subtitle, .ts-subtitle, .inbox-subtitle { font-size: 13px; color: #a3acc2; }
-  .wn-footer, .ts-footer, .inbox-footer { border-top: 1px solid #2a375c; padding: 12px 22px calc(18px + env(safe-area-inset-bottom)); }
+  .wn-head, .ts-modal-head, .inbox-head { border-bottom: 1px solid #2a2a2a; padding: 14px 22px 16px; }
+  .wn-subtitle, .ts-subtitle, .inbox-subtitle { font-size: 13px; color: #a3a3a3; }
+  .wn-footer, .ts-footer, .inbox-footer { border-top: 1px solid #2a2a2a; padding: 12px 22px calc(18px + env(safe-area-inset-bottom)); }
   .wn-scroll, .inbox-scroll { padding: 16px 22px; }
   .ts-scroll { padding: 16px 22px 0; }
 
   /* Form fields inside sheets */
-  .field label { font-size: 13px; color: #a3acc2; letter-spacing: 0; }
-  .field input, .field select, .field textarea { background: #16213f; border: 1px solid #2a375c; border-radius: 12px; min-height: 48px; font-size: 15px; color: #eef1f7; font-family: 'IBM Plex Sans', sans-serif; }
+  .field label { font-size: 13px; color: #a3a3a3; letter-spacing: 0; }
+  .field input, .field select, .field textarea { background: #111111; border: 1px solid #2a2a2a; border-radius: 12px; min-height: 48px; font-size: 15px; color: #eef1f7; font-family: 'IBM Plex Sans', sans-serif; }
   .field textarea { min-height: 100px; padding-top: 12px; }
-  .field input::placeholder, .field textarea::placeholder { color: #a3acc2; opacity: 0.6; }
+  .field input::placeholder, .field textarea::placeholder { color: #a3a3a3; opacity: 0.6; }
   .field input:focus, .field select:focus, .field textarea:focus { border-color: #d8b65a; }
-  .field select option { background: #16213f; }
-  .loc-btn { background: transparent; border: 1px dashed #2a375c; color: #eef1f7; border-radius: 12px; min-height: 48px; font-size: 15px; font-weight: 500; }
+  .field select option { background: #111111; }
+  .loc-btn { background: transparent; border: 1px dashed #2a2a2a; color: #eef1f7; border-radius: 12px; min-height: 48px; font-size: 15px; font-weight: 500; }
   .loc-status { color: #6fd6c8; }
 
   /* Buttons */
   .modal-btn, .btn-newday, .tnc-agree-btn, .ts-dl-pdf { background: #d8b65a; color: #1a1606; border: none; border-radius: 14px; min-height: 52px; font-family: 'IBM Plex Sans', sans-serif; font-size: 15px; font-weight: 600; box-shadow: none; letter-spacing: 0; }
   .modal-btn:active, .btn-newday:active, .modal-cancel:active { transform: scale(0.98); }
-  .modal-cancel, .wn-close-btn, .ts-close-btn, .inbox-close-btn { background: transparent; border: 1px solid #2a375c; color: #eef1f7; border-radius: 14px; min-height: 50px; font-family: 'IBM Plex Sans', sans-serif; font-size: 15px; font-weight: 500; }
+  .modal-cancel, .wn-close-btn, .ts-close-btn, .inbox-close-btn { background: transparent; border: 1px solid #2a2a2a; color: #eef1f7; border-radius: 14px; min-height: 50px; font-family: 'IBM Plex Sans', sans-serif; font-size: 15px; font-weight: 500; }
   .ts-dl-btn { border-radius: 14px; min-height: 50px; font-size: 14px; }
-  .ts-dl-csv { background: #16213f; border: 1px solid #2a375c; color: #eef1f7; }
+  .ts-dl-csv { background: #111111; border: 1px solid #2a2a2a; color: #eef1f7; }
   #modal-clockout .modal-btn { background: #ef6461 !important; color: #ffffff !important; }
-  #co-loc-btn { background: transparent !important; border: 1px dashed #2a375c !important; color: #eef1f7 !important; font-weight: 500 !important; min-height: 52px; border-radius: 14px !important; }
+  #co-loc-btn { background: transparent !important; border: 1px dashed #2a2a2a !important; color: #eef1f7 !important; font-weight: 500 !important; min-height: 52px; border-radius: 14px !important; }
   #co-loc-proceed-btn { background: #d8b65a !important; color: #1a1606 !important; border-radius: 14px !important; min-height: 52px; }
 
   /* Report types */
   .report-type-grid { gap: 8px; }
-  .report-type-btn { background: #16213f; border: 1px solid #2a375c; color: #eef1f7; border-radius: 14px; padding: 14px 8px 12px; font-size: 13px; display: flex; flex-direction: column; align-items: center; gap: 8px; }
-  .report-type-btn .rt-icon { margin: 0; color: #a3acc2; display: flex; }
+  .report-type-btn { background: #111111; border: 1px solid #2a2a2a; color: #eef1f7; border-radius: 14px; padding: 14px 8px 12px; font-size: 13px; display: flex; flex-direction: column; align-items: center; gap: 8px; }
+  .report-type-btn .rt-icon { margin: 0; color: #a3a3a3; display: flex; }
   .report-type-btn.selected { background: rgba(216,182,90,0.1); border-color: #d8b65a; color: #eef1f7; }
   .report-type-btn.selected .rt-icon { color: #d8b65a; }
-  .photo-upload-area { border: 1px dashed #2a375c; border-radius: 14px; }
+  .photo-upload-area { border: 1px dashed #2a2a2a; border-radius: 14px; }
   .photo-count { color: #d8b65a; }
-  .break-summary { background: #16213f; border: 1px solid #2a375c; border-radius: 14px; }
+  .break-summary { background: #111111; border: 1px solid #2a2a2a; border-radius: 14px; }
   .break-val { color: #eef1f7; }
 
   /* Info rows / cards used across sheets */
-  .info-card, .co-summary { background: #16213f; border: 1px solid #2a375c; }
-  .info-card h4, .co-summary h4 { color: #a3acc2; letter-spacing: 1.2px; font-weight: 500; }
-  .tour-card, .tour-warning, .tour-tiffany, .tnc-section, .wn-update-card, .ts-shift-card, .inbox-msg-card { background: #16213f; border: 1px solid #2a375c; border-radius: 14px; }
+  .info-card, .co-summary { background: #111111; border: 1px solid #2a2a2a; }
+  .info-card h4, .co-summary h4 { color: #a3a3a3; letter-spacing: 1.2px; font-weight: 500; }
+  .tour-card, .tour-warning, .tour-tiffany, .tnc-section, .wn-update-card, .ts-shift-card, .inbox-msg-card { background: #111111; border: 1px solid #2a2a2a; border-radius: 14px; }
   .tour-warning { border-color: rgba(239,100,97,0.35); }
 
   /* Menu drawer */
-  .menu-overlay { background: rgba(5,9,20,0.6); }
-  .menu-drawer { width: 288px; left: -300px; background: #0e1730; border-right: 1px solid #2a375c; box-shadow: 20px 0 60px rgba(0,0,0,0.35); }
+  .menu-overlay { background: rgba(0,0,0,0.6); }
+  .menu-drawer { width: 288px; left: -300px; background: #000000; border-right: 1px solid #2a2a2a; box-shadow: 20px 0 60px rgba(0,0,0,0.35); }
   .menu-drawer.open { left: 0; }
-  .menu-header { padding: calc(28px + env(safe-area-inset-top)) 20px 18px; border-bottom: 1px solid #2a375c; }
+  .menu-header { padding: calc(28px + env(safe-area-inset-top)) 20px 18px; border-bottom: 1px solid #2a2a2a; }
   .menu-header-title { font-size: 15px; }
   .menu-header-sub { font-size: 12px; }
-  .menu-employee-chip { background: #16213f; border: 1px solid #2a375c; border-radius: 12px; margin-top: 16px; }
+  .menu-employee-chip { background: #111111; border: 1px solid #2a2a2a; border-radius: 12px; margin-top: 16px; }
   .menu-items { padding: 12px 10px; gap: 2px; }
   .menu-item { color: #eef1f7; font-size: 15px; font-weight: 400; padding: 0 12px; min-height: 48px; border: none; border-radius: 12px; }
-  .menu-item:hover, .menu-item.active-item { background: #16213f; border-color: transparent; color: #eef1f7; }
-  .menu-item-icon { color: #a3acc2; width: 22px; display: flex; align-items: center; justify-content: center; font-size: 0; }
+  .menu-item:hover, .menu-item.active-item { background: #111111; border-color: transparent; color: #eef1f7; }
+  .menu-item-icon { color: #a3a3a3; width: 22px; display: flex; align-items: center; justify-content: center; font-size: 0; }
   .mi-live-dot { width: 8px; height: 8px; border-radius: 50%; background: #6fd6c8; display: block; }
   .menu-item.inbox-flash, .menu-item.whats-new-flash { animation: none; color: #eef1f7; background: transparent; box-shadow: none; }
   .cherry-dot, .whats-new-dot { box-shadow: none; animation: none; width: 8px; height: 8px; }
   .whats-new-dot { background: #6fd6c8; }
   .cherry-dot { background: #ef6461; }
   .menu-item-badge, .inbox-badge { background: #ef6461; color: #fff; font-weight: 600; }
-  .menu-footer { border-top: 1px solid #2a375c; font-size: 12px; padding: 16px 22px calc(16px + env(safe-area-inset-bottom)); }
-  .hamburger-btn { width: 44px; height: 44px; border-radius: 22px; background: #16213f; border: 1px solid #2a375c; }
+  .menu-footer { border-top: 1px solid #2a2a2a; font-size: 12px; padding: 16px 22px calc(16px + env(safe-area-inset-bottom)); }
+  .hamburger-btn { width: 44px; height: 44px; border-radius: 22px; background: #111111; border: 1px solid #2a2a2a; }
   .hamburger-btn span { background: #eef1f7; height: 1.8px; }
 
   /* What's new */
   .wn-new-pill { background: rgba(111,214,200,0.12); border-color: rgba(111,214,200,0.35); color: #6fd6c8; font-weight: 600; }
-  .wn-update-card.new-update { background: #16213f; border-color: rgba(111,214,200,0.4); }
+  .wn-update-card.new-update { background: #111111; border-color: rgba(111,214,200,0.4); }
   .wn-update-card.new-update::before { display: none; }
-  .wn-version { color: #a3acc2; font-weight: 600; letter-spacing: 1.2px; }
+  .wn-version { color: #a3a3a3; font-weight: 600; letter-spacing: 1.2px; }
   .wn-version.new-ver { color: #6fd6c8; }
   .wn-update-title { font-weight: 600; font-size: 16px; }
   .wn-update-title.new-title { color: #eef1f7; }
   .wn-new-tag { background: rgba(111,214,200,0.12); border-color: rgba(111,214,200,0.35); color: #6fd6c8; font-weight: 600; }
 
   /* Timesheets */
-  .ts-period-tab { background: transparent; border: 1px solid #2a375c; color: #a3acc2; border-radius: 10px; min-height: 40px; font-size: 12px; font-weight: 500; }
-  .ts-period-tab.active { background: #eef1f7; border-color: #eef1f7; color: #0e1730; }
-  .ts-period-row input[type="date"], .ts-period-row select { background: #16213f; border: 1px solid #2a375c; border-radius: 10px; min-height: 42px; }
-  .ts-period-apply { background: #16213f; border: 1px solid #2a375c; color: #eef1f7; border-radius: 10px; min-height: 42px; font-weight: 600; }
-  .ts-day-label { color: #a3acc2; font-weight: 500; letter-spacing: 1.2px; border-bottom-color: #2a375c; }
+  .ts-period-tab { background: transparent; border: 1px solid #2a2a2a; color: #a3a3a3; border-radius: 10px; min-height: 40px; font-size: 12px; font-weight: 500; }
+  .ts-period-tab.active { background: #eef1f7; border-color: #eef1f7; color: #000000; }
+  .ts-period-row input[type="date"], .ts-period-row select { background: #111111; border: 1px solid #2a2a2a; border-radius: 10px; min-height: 42px; }
+  .ts-period-apply { background: #111111; border: 1px solid #2a2a2a; color: #eef1f7; border-radius: 10px; min-height: 42px; font-weight: 600; }
+  .ts-day-label { color: #a3a3a3; font-weight: 500; letter-spacing: 1.2px; border-bottom-color: #2a2a2a; }
   .ts-day-hours { color: #eef1f7; }
-  .ts-job-dot { color: #a3acc2; }
-  .ts-jobs-list { border-top-color: #2a375c; }
+  .ts-job-dot { color: #a3a3a3; }
+  .ts-jobs-list { border-top-color: #2a2a2a; }
 
   /* Inbox */
-  .inbox-msg-card.unread { background: #16213f; border-color: rgba(216,182,90,0.45); }
+  .inbox-msg-card.unread { background: #111111; border-color: rgba(216,182,90,0.45); }
   .inbox-msg-card.unread::before { display: none; }
-  .inbox-msg-from { color: #a3acc2; font-weight: 500; letter-spacing: 1px; }
+  .inbox-msg-from { color: #a3a3a3; font-weight: 500; letter-spacing: 1px; }
   .inbox-msg-card.unread .inbox-msg-from { color: #d8b65a; }
   .inbox-msg-subject { font-size: 15px; font-weight: 600; }
-  .inbox-msg-tag { background: transparent; border-color: #2a375c; color: #a3acc2; }
+  .inbox-msg-tag { background: transparent; border-color: #2a2a2a; color: #a3a3a3; }
   .inbox-msg-tag.urgent { background: rgba(239,100,97,0.12); border-color: rgba(239,100,97,0.35); color: #ff9b98; }
   .inbox-msg-tag.info { background: rgba(111,214,200,0.1); border-color: rgba(111,214,200,0.3); color: #6fd6c8; }
 
   /* Onboarding (Before you start / Home screen) */
-  #modal-tnc, #modal-home-screen { background: rgba(5,9,20,0.85); }
-  .tnc-box { background: #121c36; border: 1px solid #2a375c; border-radius: 24px; box-shadow: 0 30px 80px rgba(0,0,0,0.45); }
-  .tnc-header { padding: 26px 24px 18px; border-bottom: 1px solid #2a375c; }
-  .tnc-badge { background: transparent; border: 1px solid #2a375c; color: #a3acc2; font-weight: 500; letter-spacing: 1px; text-transform: uppercase; font-size: 11px; }
+  #modal-tnc, #modal-home-screen { background: rgba(0,0,0,0.85); }
+  .tnc-box { background: #0b0b0b; border: 1px solid #2a2a2a; border-radius: 24px; box-shadow: 0 30px 80px rgba(0,0,0,0.45); }
+  .tnc-header { padding: 26px 24px 18px; border-bottom: 1px solid #2a2a2a; }
+  .tnc-badge { background: transparent; border: 1px solid #2a2a2a; color: #a3a3a3; font-weight: 500; letter-spacing: 1px; text-transform: uppercase; font-size: 11px; }
   .tnc-title { font-size: 24px; line-height: 1.2; margin-bottom: 8px; }
   .tnc-subtitle { font-size: 14px; }
   .tnc-section-title { color: #eef1f7; font-size: 14px; font-weight: 600; letter-spacing: 0; }
   .tnc-section-title svg { color: #d8b65a; }
   .tnc-section-body { font-size: 13px; line-height: 1.65; }
-  .tnc-footer { border-top: 1px solid #2a375c; }
-  .tnc-checkbox-row { background: #16213f; border: 1px solid #2a375c; border-radius: 14px; }
+  .tnc-footer { border-top: 1px solid #2a2a2a; }
+  .tnc-checkbox-row { background: #111111; border: 1px solid #2a2a2a; border-radius: 14px; }
   .tnc-checkbox-label { font-size: 13px; }
   .tnc-agree-btn { opacity: 0.35; }
   .tnc-agree-btn.enabled { opacity: 1; }
 
   /* Clocked out */
-  #clockedout { background: #0e1730; padding: 0; text-align: left; align-items: stretch; justify-content: flex-start; }
+  #clockedout { background: #000000; padding: 0; text-align: left; align-items: stretch; justify-content: flex-start; }
   .co-wrap { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 40px 24px 20px; text-align: center; }
   .co-check { width: 64px; height: 64px; border-radius: 32px; background: rgba(111,214,200,0.12); color: #6fd6c8; display: flex; align-items: center; justify-content: center; margin-bottom: 22px; animation: coPop 0.5s cubic-bezier(.2,1.4,.4,1) both; }
   @keyframes coPop { from { transform: scale(0.6); opacity: 0; } to { transform: scale(1); opacity: 1; } }
   .co-title { font-family: 'IBM Plex Sans', sans-serif; font-size: 28px; font-weight: 600; letter-spacing: -0.5px; color: #eef1f7; margin-bottom: 6px; }
-  .co-sub { font-size: 14px; color: #a3acc2; margin-bottom: 34px; }
-  .co-hours-label { font-size: 12px; letter-spacing: 1.2px; color: #a3acc2; margin-bottom: 8px; }
+  .co-sub { font-size: 14px; color: #a3a3a3; margin-bottom: 34px; }
+  .co-hours-label { font-size: 12px; letter-spacing: 1.2px; color: #a3a3a3; margin-bottom: 8px; }
   .co-hours { font-family: 'IBM Plex Mono', monospace; font-size: 48px; font-weight: 500; color: #d8b65a; line-height: 1; margin-bottom: 30px; font-variant-numeric: tabular-nums; }
-  .co-grid { width: 100%; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1px; background: #2a375c; border: 1px solid #2a375c; border-radius: 16px; overflow: hidden; text-align: left; }
-  .co-cell { background: #16213f; padding: 14px 16px; display: flex; flex-direction: column; gap: 4px; min-width: 0; }
-  .co-k { font-size: 12px; color: #a3acc2; }
+  .co-grid { width: 100%; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1px; background: #2a2a2a; border: 1px solid #2a2a2a; border-radius: 16px; overflow: hidden; text-align: left; }
+  .co-cell { background: #111111; padding: 14px 16px; display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+  .co-k { font-size: 12px; color: #a3a3a3; }
   .co-v { font-size: 15px; font-weight: 500; color: #eef1f7; overflow-wrap: anywhere; }
   .co-footer { padding: 12px 24px calc(18px + env(safe-area-inset-bottom)); }
   .btn-newday { width: 100%; padding: 0; }
@@ -1361,26 +1361,54 @@
   /* Toast */
   #toast { font-family: 'IBM Plex Sans', sans-serif; }
   /* ═══ v2.1.2 — mandatory location ═══ */
-  .qr-sub { font-size: 14px; color: #a3acc2; margin-bottom: 18px; }
-  .loc-gate { position: fixed; inset: 0; z-index: 9990; background: rgba(5,9,20,0.92); display: flex; align-items: center; justify-content: center; padding: 24px; backdrop-filter: blur(6px); }
+  .qr-sub { font-size: 14px; color: #a3a3a3; margin-bottom: 18px; }
+  .loc-gate { position: fixed; inset: 0; z-index: 9990; background: rgba(0,0,0,0.92); display: flex; align-items: center; justify-content: center; padding: 24px; backdrop-filter: blur(6px); }
   .loc-gate[hidden] { display: none; }
-  .loc-gate-card { width: 100%; max-width: 380px; background: #121c36; border: 1px solid #2a375c; border-radius: 24px; padding: 28px 24px 22px; text-align: center; font-family: 'IBM Plex Sans', sans-serif; }
+  .loc-gate-card { width: 100%; max-width: 380px; background: #0b0b0b; border: 1px solid #2a2a2a; border-radius: 24px; padding: 28px 24px 22px; text-align: center; font-family: 'IBM Plex Sans', sans-serif; }
   .loc-gate-icon { width: 60px; height: 60px; border-radius: 30px; background: rgba(216,182,90,0.12); color: #d8b65a; display: flex; align-items: center; justify-content: center; margin: 0 auto 18px; }
   .loc-gate-title { font-size: 21px; font-weight: 600; color: #eef1f7; letter-spacing: -0.3px; margin-bottom: 8px; }
-  .loc-gate-text { font-size: 14px; color: #a3acc2; line-height: 1.55; margin-bottom: 18px; }
-  .loc-gate-status { min-height: 22px; font-size: 14px; color: #a3acc2; display: flex; align-items: center; justify-content: center; gap: 10px; line-height: 1.5; }
+  .loc-gate-text { font-size: 14px; color: #a3a3a3; line-height: 1.55; margin-bottom: 18px; }
+  .loc-gate-status { min-height: 22px; font-size: 14px; color: #a3a3a3; display: flex; align-items: center; justify-content: center; gap: 10px; line-height: 1.5; }
   .loc-gate-status.error { color: #ff9b98; }
   .loc-gate-status.ok { color: #6fd6c8; }
-  .loc-spin { width: 16px; height: 16px; border-radius: 50%; border: 2px solid #2a375c; border-top-color: #d8b65a; animation: locSpin 0.8s linear infinite; flex-shrink: 0; }
+  .loc-spin { width: 16px; height: 16px; border-radius: 50%; border: 2px solid #2a2a2a; border-top-color: #d8b65a; animation: locSpin 0.8s linear infinite; flex-shrink: 0; }
   .loc-gate-status.error .loc-spin, .loc-gate-status.ok .loc-spin { display: none; }
   @keyframes locSpin { to { transform: rotate(360deg); } }
   .loc-gate-btn { width: 100%; min-height: 52px; margin-top: 18px; border: none; border-radius: 14px; background: #d8b65a; color: #1a1606; font-family: inherit; font-size: 15px; font-weight: 600; cursor: pointer; }
-  .loc-gate-cancel { width: 100%; min-height: 48px; margin-top: 10px; border: 1px solid #2a375c; border-radius: 14px; background: transparent; color: #eef1f7; font-family: inherit; font-size: 15px; cursor: pointer; }
+  .loc-gate-cancel { width: 100%; min-height: 48px; margin-top: 10px; border: 1px solid #2a2a2a; border-radius: 14px; background: transparent; color: #eef1f7; font-family: inherit; font-size: 15px; cursor: pointer; }
   .loc-gate-btn[hidden], .loc-gate-cancel[hidden] { display: none; }
   /* ═══ v2.1.3 — site name from GPS ═══ */
   .ci2-site[readonly] { background: transparent; border-style: dashed; color: #eef1f7; font-weight: 500; cursor: default; pointer-events: none; }
-  .ci2-site.filled { border-style: solid; background: #16213f; }
-  .ci2-site.finding { color: #a3acc2; font-weight: 400; }
+  .ci2-site.filled { border-style: solid; background: #111111; }
+  .ci2-site.finding { color: #a3a3a3; font-weight: 400; }
+  /* ═══ Warehouse geofence ═══ */
+  .geo-card { background: #111111; border: 1px solid #2a2a2a; border-radius: 18px; padding: 18px; margin-bottom: 28px; }
+  .geo-card.inside { border-color: rgba(111,214,200,0.55); }
+  .geo-top { display: flex; align-items: center; gap: 12px; margin-bottom: 16px; }
+  .geo-pin { width: 40px; height: 40px; border-radius: 12px; background: rgba(216,182,90,0.12); color: #d8b65a; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+  .geo-card.inside .geo-pin { background: rgba(111,214,200,0.14); color: #6fd6c8; }
+  .geo-name { font-size: 15px; font-weight: 600; color: #f2f2f2; }
+  .geo-addr { font-size: 12px; color: #a3a3a3; margin-top: 2px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .geo-dist { font-family: 'IBM Plex Mono', monospace; font-size: 40px; font-weight: 500; color: #f2f2f2; line-height: 1; font-variant-numeric: tabular-nums; }
+  .geo-card.inside .geo-dist { color: #6fd6c8; }
+  .geo-status { display: flex; align-items: center; gap: 8px; font-size: 14px; color: #a3a3a3; margin: 8px 0 14px; min-height: 20px; }
+  .geo-status.ok { color: #6fd6c8; } .geo-status.err { color: #ff9b98; }
+  .geo-status.ok .loc-spin, .geo-status.err .loc-spin { display: none; }
+  .geo-bar { height: 4px; border-radius: 2px; background: #2a2a2a; overflow: hidden; margin-bottom: 12px; }
+  .geo-bar-fill { height: 100%; width: 0%; background: #d8b65a; border-radius: 2px; transition: width 0.6s ease; }
+  .geo-card.inside .geo-bar-fill { background: #6fd6c8; }
+  .geo-dir { margin: 2px 0 14px; }
+  .geo-dir[hidden] { display: none; }
+  .geo-dir-label { font-size: 13px; color: #e6c878; margin-bottom: 8px; }
+  .geo-dir-row { display: flex; gap: 8px; }
+  .geo-dir-btn { flex: 1; min-height: 48px; border-radius: 12px; border: 1px solid #2a2a2a; background: #1a1a1a; color: #f2f2f2; font-family: inherit; font-size: 14px; font-weight: 500; display: flex; align-items: center; justify-content: center; gap: 7px; text-decoration: none; cursor: pointer; }
+  .geo-dir-btn:active { transform: scale(0.98); }
+  .geo-dir-btn svg { color: #d8b65a; }
+  .pw-geo { display: flex; align-items: center; gap: 8px; margin-top: 14px; padding: 12px 14px; border-radius: 14px; background: #111111; border: 1px solid #2a2a2a; font-size: 13px; color: #a3a3a3; }
+  .pw-geo-dot { width: 8px; height: 8px; border-radius: 50%; background: #6fd6c8; flex-shrink: 0; }
+  .pw-geo.away { border-color: rgba(216,182,90,0.45); color: #e6c878; }
+  .pw-geo.away .pw-geo-dot { background: #d8b65a; }
+  .pw-geo.unknown .pw-geo-dot { background: #3a3a3a; }
 </style>
 </head>
 <body>
@@ -1398,7 +1426,7 @@
       <div class="tnc-section">
         <div class="tnc-section-title"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg> Location access</div>
         <div class="tnc-section-body">
-          This app uses your location to record your job sites and help manage your shift. When your browser asks for location permission, please select <strong>"Always Allow"</strong> so everything works smoothly throughout your shift.
+          This is the <strong>warehouse</strong> app. It clocks you in automatically when you're within <strong>100 m</strong> of the warehouse, and clocks you out automatically when you go more than <strong>500 m</strong> away. You can't clock in from anywhere else. When asked, please <strong>allow location</strong>, and open this app when you arrive at work.
         </div>
       </div>
 
@@ -1450,7 +1478,7 @@
 <!-- SPLASH -->
 <div id="splash" class="screen active">
   <div class="splash-logo">
-    <svg class="ep-logo" width="140" height="140" viewBox="0 0 140 140" role="img" aria-label="Employee Portal logo"><rect width="140" height="140" rx="33.3" fill="#16213f"/><svg x="20.0" y="20.0" width="100.0" height="100.0" viewBox="0 0 180 180"><path d="M90 40 A50 50 0 1 1 46.7 65" fill="none" stroke="#d8b65a" stroke-width="16" stroke-linecap="round"/><circle cx="90" cy="90" r="11" fill="#eef1f7"/></svg></svg>
+    <svg class="ep-logo" width="140" height="140" viewBox="0 0 140 140" role="img" aria-label="Employee Portal logo"><rect width="140" height="140" rx="33.3" fill="#111111"/><svg x="20.0" y="20.0" width="100.0" height="100.0" viewBox="0 0 180 180"><path d="M90 40 A50 50 0 1 1 46.7 65" fill="none" stroke="#d8b65a" stroke-width="16" stroke-linecap="round"/><circle cx="90" cy="90" r="11" fill="#eef1f7"/></svg></svg>
     <div>
       <div class="splash-name">Employee Portal</div>
     </div>
@@ -1469,7 +1497,7 @@
 
   <div class="ci2-scroll">
     <h1 class="ci2-greet">Good <span id="greeting-time">morning</span><span id="ci-greet-name"></span></h1>
-    <p class="ci2-lead">Capture your location and you're ready to clock in.</p>
+    <p class="ci2-lead">Arrive at the warehouse and you'll be clocked in automatically.</p>
 
     <!-- Returning employee (shown when credentials are saved) -->
     <div id="returning-banner" class="ci2-who" style="display:none;">
@@ -1489,29 +1517,38 @@
       <input class="ci2-input" type="text" id="emp-id" placeholder="e.g. EMP-0042">
     </div>
 
+    <!-- Hidden legacy fields so shared logic keeps working -->
+    <div style="display:none" aria-hidden="true">
+      <div class="loc-status" id="loc-status"></div>
+      <input type="text" id="job-address" readonly tabindex="-1">
+      <div id="site-street"></div>
+    </div>
+
+    <!-- WAREHOUSE GEOFENCE STATUS -->
+    <div class="geo-card" id="geo-card">
+      <div class="geo-top">
+        <div class="geo-pin"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21V9l9-5 9 5v12"/><path d="M7 21v-7h10v7M7 17h10"/></svg></div>
+        <div style="min-width:0;">
+          <div class="geo-name" id="geo-name">Warehouse</div>
+          <div class="geo-addr" id="geo-addr"></div>
+        </div>
+      </div>
+      <div class="geo-dist" id="geo-dist">—</div>
+      <div class="geo-status" id="geo-status"><span class="loc-spin"></span>Checking your location…</div>
+      <div class="geo-bar"><div class="geo-bar-fill" id="geo-bar-fill"></div></div>
+      <div class="geo-dir" id="geo-dir" hidden>
+        <div class="geo-dir-label">You're not at the warehouse yet — get directions</div>
+        <div class="geo-dir-row">
+          <a class="geo-dir-btn" id="geo-dir-google" target="_blank" rel="noopener"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l18-8-8 18-2-8z"/></svg>Google Maps</a>
+          <a class="geo-dir-btn" id="geo-dir-apple" target="_blank" rel="noopener"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Apple Maps</a>
+        </div>
+      </div>
+      <div class="ci2-muted ci2-small" id="geo-hint">You'll be clocked in automatically once you're within 100 m of the warehouse. Keep this app open when you arrive.</div>
+    </div>
+
     <div class="ci2-steps">
-      <div class="ci2-step" id="step-gps">
-        <div class="ci2-rail"><span class="ci2-num">1</span><span class="ci2-line"></span></div>
-        <div class="ci2-step-body">
-          <div class="ci2-step-title">Capture your location</div>
-          <button class="ci2-gps-btn" onclick="getLocation()">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
-            Capture GPS
-          </button>
-          <div class="loc-status" id="loc-status"></div>
-          <div class="ci2-muted ci2-small">Only clock in once you've arrived at your first site.</div>
-        </div>
-      </div>
-      <div class="ci2-step" id="step-addr">
-        <div class="ci2-rail"><span class="ci2-num">2</span><span class="ci2-line"></span></div>
-        <div class="ci2-step-body">
-          <label class="ci2-step-title" for="job-address">Site</label>
-          <input class="ci2-input ci2-site" type="text" id="job-address" readonly tabindex="-1" aria-readonly="true" placeholder="Filled in automatically from your GPS">
-          <div class="ci2-muted ci2-small" id="site-street"></div>
-        </div>
-      </div>
-      <div class="ci2-step" id="step-shift">
-        <div class="ci2-rail"><span class="ci2-num">3</span></div>
+      <div class="ci2-step done" id="step-shift">
+        <div class="ci2-rail"><span class="ci2-num">1</span></div>
         <div class="ci2-step-body">
           <label class="ci2-step-title" for="shift-type">Shift type</label>
           <select class="ci2-input" id="shift-type">
@@ -1528,8 +1565,8 @@
   </div>
 
   <div class="ci2-footer">
-    <button class="ci2-btn" id="btn-ci" onclick="beginClockIn()" disabled>Clock in</button>
-    <div class="ci2-version">Employee Portal · v2.2.0</div>
+    <button class="ci2-btn" id="btn-ci" onclick="beginClockIn()" disabled>Get within 100 m to clock in</button>
+    <div class="ci2-version">Employee Portal · v2.2.0-W</div>
   </div>
 </div>
 
@@ -1541,7 +1578,7 @@
       <div class="pw-date" id="pw-date">—</div>
     </div>
     <div class="pw-head-actions">
-      <button class="pw-chip" onclick="openAddJob()">
+      <button class="pw-chip" onclick="openAddJob()" style="display:none;">
         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#d8b65a" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>Job
       </button>
       <button class="pw-icon-btn" onclick="openMenu()" aria-label="Menu">
@@ -1576,6 +1613,7 @@
       <span><span id="wi-shift">—</span> shift</span>
       <span>Break <span id="wi-break">0:00</span></span>
     </div>
+    <div class="pw-geo unknown" id="pw-geo"><span class="pw-geo-dot"></span><span id="pw-geo-text">Checking your location…</span></div>
 
     <!-- Break Timer Card — visible only on break -->
     <div class="break-timer-card pw-break-card" id="break-timer-card">
@@ -1770,12 +1808,17 @@
         If you force-close or swipe away this app during your shift, the system <strong style="color:var(--white);">will not receive your clock-out</strong> and your shift timer will stop updating. This may affect your pay records. Always use the <strong style="color:var(--white);">Clock Out</strong> button to end your shift properly.
       </div>
 
-      <div style="background:rgba(111,214,200,0.07);border-left:3px solid rgba(111,214,200,0.5);border-radius:0 8px 8px 0;padding:12px 14px;">
+      <div style="background:rgba(216,182,90,0.08);border-left:3px solid #d8b65a;border-radius:0 8px 8px 0;padding:12px 14px;">
+        <div style="color:#d8b65a;font-weight:600;font-size:13px;margin-bottom:4px;">🏭 Automatic Clock In &amp; Out</div>
+        <strong style="color:var(--white);">Open this app when you arrive at the warehouse.</strong> Once you're within <strong style="color:var(--white);">100 m</strong> you're clocked in automatically — you can't clock in from anywhere else. When you go more than <strong style="color:var(--white);">500 m</strong> away you're clocked out automatically. You can also tap <strong style="color:var(--white);">Clock out</strong> yourself at any time. Phones pause apps in the background, so if the app was closed when you left, your clock-out is recorded the next time you open it — your manager will check it.
+      </div>
+
+      <div style="display:none;">
         <div style="color:#6fd6c8;font-weight:600;font-size:13px;margin-bottom:4px;">🔵 How to Know Your Location Is Being Tracked</div>
         When you are clocked in, look at the <strong style="color:#6fd6c8;">Tiffany blue pill</strong> on your shift timer showing the current day — for example "Monday". As long as that pill is visible and glowing teal, your location is actively being tracked. If it disappears and reverts to plain text, tracking has paused (e.g. you are on break or GPS is temporarily unavailable).
       </div>
 
-      <div>
+      <div style="display:none;">
         <div style="color:var(--white);font-weight:600;margin-bottom:4px;">📍 Always Capture GPS When Adding a Job</div>
         When you tap <strong style="color:var(--white);">+ Add Job</strong>, you must tap the GPS button before confirming. This records your exact location at that job site and is required for each new location.
       </div>
@@ -1870,7 +1913,7 @@
 <div class="menu-drawer" id="menu-drawer">
   <div class="menu-header">
     <div class="menu-header-logo">
-      <div class="menu-header-emblem"><svg class="ep-logo" width="38" height="38" viewBox="0 0 38 38" role="img" aria-label="Employee Portal logo"><rect width="38" height="38" rx="9.0" fill="#16213f"/><svg x="5.4" y="5.4" width="27.1" height="27.1" viewBox="0 0 180 180"><path d="M90 40 A50 50 0 1 1 46.7 65" fill="none" stroke="#d8b65a" stroke-width="16" stroke-linecap="round"/><circle cx="90" cy="90" r="11" fill="#eef1f7"/></svg></svg></div>
+      <div class="menu-header-emblem"><svg class="ep-logo" width="38" height="38" viewBox="0 0 38 38" role="img" aria-label="Employee Portal logo"><rect width="38" height="38" rx="9.0" fill="#111111"/><svg x="5.4" y="5.4" width="27.1" height="27.1" viewBox="0 0 180 180"><path d="M90 40 A50 50 0 1 1 46.7 65" fill="none" stroke="#d8b65a" stroke-width="16" stroke-linecap="round"/><circle cx="90" cy="90" r="11" fill="#eef1f7"/></svg></svg></div>
       <div>
         <div class="menu-header-title">Employee Portal</div>
         <div class="menu-header-sub">v2.2.0</div>
@@ -1920,7 +1963,7 @@
       <span>App Guide</span>
     </div>
   </div>
-  <div class="menu-footer">Employee Portal © 2025<br><span style="font-size:10px;color:rgba(163,172,194,0.5);letter-spacing:0.5px;">Current version v2.2.0</span></div>
+  <div class="menu-footer">Employee Portal © 2025<br><span style="font-size:10px;color:rgba(163,163,163,0.5);letter-spacing:0.5px;">Current version v2.2.0</span></div>
 </div>
 
 <!-- JOBS FOR THE DAY MODAL -->
@@ -2176,6 +2219,28 @@
 const SHEETS_URL = 'https://script.google.com/macros/s/AKfycbwOKy-LdKcREXyjFKmj15EDD3NKBacvpvpkX3n_jO5wGf6rw2kfp_FdzYKloOAlPAw8oA/exec';
 
 // ══════════════════════════════════════════
+//  ★ WAREHOUSE LOCATION ★
+//  To move the geofence: in Google Maps, long-press (phone) or right-click
+//  (computer) on the building, copy the two numbers and paste them below.
+// ══════════════════════════════════════════
+const WAREHOUSE = {
+  name:    'Pi Cleaning Warehouse',
+  address: 'Factory 2/4 Weddel Ct, Laverton North VIC 3026',
+  lat:     -37.8268,   // exact warehouse latitude (supplied by Anmol)
+  lng:     144.7977    // exact warehouse longitude
+};
+const CLOCK_IN_RADIUS_M       = 100;  // must be this close to clock in (auto or by tapping)
+const CLOCK_OUT_RADIUS_M      = 500;  // going this far away clocks you out automatically
+const MAX_ACCURACY_CLOCK_IN_M = 100;  // ignore fuzzy fixes (±metres) when clocking in
+const MAX_ACCURACY_CLOCK_OUT_M = 250; // ignore very fuzzy fixes when deciding someone has left
+const GEO_REARM_RADIUS_M      = 150;  // after clocking out on site, auto clock-in waits until they've walked this far away
+const GEO_FIX_MAX_AGE_MS      = 60 * 1000;
+const GEO_POLL_MS             = 20 * 1000;
+const GEO_OUT_CONFIRM_MS      = 15 * 1000;  // must stay outside 500 m for this long (stops a single GPS jump clocking someone out)
+const GEO_LATE_DETECT_MS      = 10 * 60 * 1000;
+const GEO_ARMED_KEY           = 'piwh_geo_armed';
+
+// ══════════════════════════════════════════
 //  MAX SHIFT DURATION: 15 hours in ms
 // ══════════════════════════════════════════
 const MAX_SHIFT_MS = 15 * 60 * 60 * 1000;
@@ -2183,7 +2248,7 @@ const MAX_SHIFT_MS = 15 * 60 * 60 * 1000;
 // ══════════════════════════════════════════
 //  CREDENTIAL MEMORY: 1 year in ms
 // ══════════════════════════════════════════
-const CRED_KEY = 'pi_employee_creds';
+const CRED_KEY = 'piwh_employee_creds';
 const CRED_TTL = 365 * 24 * 60 * 60 * 1000;
 
 function saveCredentials(name, id) {
@@ -2237,7 +2302,7 @@ function showReturningBanner(creds) {
 // ══════════════════════════════════════════
 //  PERSISTENT STATE via localStorage
 // ══════════════════════════════════════════
-const STORAGE_KEY = 'pi_cleaning_state';
+const STORAGE_KEY = 'piwh_cleaning_state';
 
 function loadState() {
   let raw = null;
@@ -2272,10 +2337,10 @@ function clearState() {
 // ══════════════════════════════════════════
 //  ADMIN DASHBOARD SYNC
 //  Writes live employee data to localStorage key
-//  'pi_active_employees' so admin.html can read it.
+//  'piwh_active_employees' so admin.html can read it.
 //  Each employee is keyed by their employee ID.
 // ══════════════════════════════════════════
-const ADMIN_KEY = 'pi_active_employees';
+const ADMIN_KEY = 'piwh_active_employees';
 
 function publishToAdminDashboard() {
   if (!state.employee || !state.employee.name || state.screen !== 'working') return;
@@ -2364,7 +2429,7 @@ let swInterval = null;
 // ══════════════════════════════════════════
 function init() {
   // Show T&C only once per 24 hours
-  const TNC_KEY = 'pi_tnc_agreed';
+  const TNC_KEY = 'piwh_tnc_agreed';
   const TNC_TTL = 24 * 60 * 60 * 1000;
   let tncRaw = null;
   try { tncRaw = localStorage.getItem(TNC_KEY); } catch(e) {}
@@ -2418,6 +2483,7 @@ function init() {
       switchScreen('clockin');
     }
     updateCITime();
+    geoStart();   // warehouse geofence — only after the saved session has been restored
   }, 3200);
 }
 
@@ -2436,6 +2502,7 @@ function restoreWorkingScreen() {
   scheduleAutoClockOut();
   startGPSTracking(); // also calls requestWakeLock()
   updateOnClockStatus();
+  geoRenderWorking(geoFresh(geoLastFix) ? geoDistanceTo(geoLastFix) : null);
   showToast('👋 Welcome back! Your session was restored.');
 }
 
@@ -2472,13 +2539,15 @@ function checkReady() {
   const creds = state._savedCreds;
   const n = creds ? creds.name : document.getElementById('emp-name').value.trim();
   const i = creds ? creds.id : document.getElementById('emp-id').value.trim();
-  const a = document.getElementById('job-address').value.trim();
-  const g = state.gps.lat !== null;
-  document.getElementById('btn-ci').disabled = !(n && i && a && g);
-  const sa = document.getElementById('step-addr'), sg = document.getElementById('step-gps'), ss = document.getElementById('step-shift');
-  if (sa) sa.classList.toggle('done', !!a);
-  if (sg) sg.classList.toggle('done', !!g);
-  if (ss) ss.classList.toggle('done', !!(a && g));
+  // Warehouse: the button only works while a fresh fix puts the phone inside the 100 m zone
+  if (state.screen === 'clockin') geoRenderClockIn();
+  const inZone = geoInClockInZone();
+  const btn = document.getElementById('btn-ci');
+  btn.disabled = !(n && i && inZone);
+  btn.textContent = !inZone ? `Get within ${CLOCK_IN_RADIUS_M} m to clock in`
+                  : !(n && i) ? 'Enter your name and ID to clock in'
+                  : 'Clock in';
+  if (n && i && inZone) setTimeout(geoMaybeAutoClockIn, 0);
   const gn = document.getElementById('ci-greet-name');
   if (gn) gn.textContent = n ? ', ' + String(n).split(' ')[0] : '';
   const av = document.getElementById('ci-avatar');
@@ -2574,7 +2643,7 @@ let gpsRetryTimer = null;
 // ══════════════════════════════════════════
 //  ADD-TO-HOME-SCREEN PROMPT — re-shown every 10 hours
 // ══════════════════════════════════════════
-const HOMESCREEN_KEY = 'pi_homescreen_prompt_ts';
+const HOMESCREEN_KEY = 'piwh_homescreen_prompt_ts';
 const HOMESCREEN_TTL = 10 * 60 * 60 * 1000; // 10 hours
 
 function shouldShowHomeScreenPrompt() {
@@ -2618,7 +2687,7 @@ function acknowledgeHomeScreenPrompt() {
 
 function acceptTnC() {
   // Store agreement timestamp — won't show again for 24 hours
-  try { localStorage.setItem('pi_tnc_agreed', JSON.stringify({ ts: Date.now() })); } catch(e) {}
+  try { localStorage.setItem('piwh_tnc_agreed', JSON.stringify({ ts: Date.now() })); } catch(e) {}
   document.getElementById('modal-tnc').classList.add('hidden');
   prewarmGPS();
   init(); // continue app init now that T&C is done
@@ -2960,8 +3029,13 @@ function breakEndChime() {
 // ══════════════════════════════════════════
 function clockIn() {
   if (state.clockInTime && state.screen === 'working') return;
-  if (!state.clockInFix || Date.now() - new Date(state.clockInFix.ts).getTime() > 120000) { beginClockIn(); return; }
-  const clockInMethod = 'Button';
+  // Warehouse: a fresh in-zone fix is mandatory — no way around the geofence
+  if (!state.clockInFix || Date.now() - new Date(state.clockInFix.ts).getTime() > GEO_FIX_MAX_AGE_MS) { showToast(`You must be within ${CLOCK_IN_RADIUS_M} m of the warehouse`); return; }
+  const ciDist = geoDistanceTo(state.clockInFix);
+  if (ciDist > CLOCK_IN_RADIUS_M || state.clockInFix.accuracy > MAX_ACCURACY_CLOCK_IN_M) { showToast(`You must be within ${CLOCK_IN_RADIUS_M} m of the warehouse`); return; }
+  const clockInMethod = state._ciMethod || 'Geofence';
+  state.site = { name: WAREHOUSE.name, street: WAREHOUSE.address, source: 'Warehouse geofence (' + Math.round(ciDist) + ' m)' };
+  document.getElementById('job-address').value = WAREHOUSE.name;
   state.gps.lat = state.clockInFix.lat; state.gps.lng = state.clockInFix.lng;
   // Use saved creds or form values
   const creds = state._savedCreds;
@@ -3019,10 +3093,16 @@ function clockIn() {
     siteStreet: state.site ? state.site.street : '',
     siteSource: state.site ? state.site.source : 'typed',
     clockInMethod: clockInMethod,
+    distanceFromWarehouseM: Math.round(ciDist),
     shiftId: state.shiftId
   });
   state.clockInFix = null;
+  state._ciMethod = null;
+  state.lastOnSiteAt = new Date().toISOString();
+  geoOutSince = null;
   saveState();
+  geoRenderWorking(ciDist);
+  showToast(clockInMethod === 'Geofence' ? '✓ You\'re at the warehouse — clocked in' : '✓ Clocked in');
 }
 
 // ══════════════════════════════════════════
@@ -3386,7 +3466,7 @@ function renderJobs() {
     const firstAddr = state.jobs && state.jobs[0] ? state.jobs[0].address : '';
     events.push({ t: new Date(state.clockInTime).getTime(), dot: 'done', title: 'Clocked in', sub: esc(firstAddr), time: fmt12(new Date(state.clockInTime)) });
   }
-  (state.jobs || []).forEach((j, i) => {
+  [].forEach((j, i) => {   // warehouse: single fixed site, so no per-job rows
     const gpsOk = j.gps && j.gps.lat;
     events.push({
       t: new Date(j.time).getTime() + 1,
@@ -3576,8 +3656,12 @@ function proceedToClockOutConfirm() {
   openModal('modal-clockout');
 }
 
-function clockOut() {
+function clockOut(opts) {
+  opts = (opts && typeof opts === 'object' && !opts.target) ? opts : {};
+  const coMethod = opts.method || 'Button';
+  const coLabel  = opts.label ? ' (' + opts.label + ')' : '';
   if (!state.clockInTime || state.screen !== 'working') return;
+  if (opts.fix) state.clockOutGps = opts.fix;
   if (!state.clockOutGps || !state.clockOutGps.lat || Date.now() - new Date(state.clockOutGps.ts).getTime() > 180000) { closeModal('modal-clockout'); confirmClockOut(); return; }
   // End any active break
   if (state.onBreak && state.currentBreakStart) {
@@ -3612,7 +3696,12 @@ function clockOut() {
   document.getElementById('co-hours').textContent = secToHMS(Math.max(0, elapsed));
   document.getElementById('co-break').textContent = secToMS(state.totalBreakSecs);
   document.getElementById('co-jobs').textContent = state.jobs.length;
-  document.getElementById('co-time').textContent = fmt12(clockOutTime);
+  document.getElementById('co-time').textContent = fmt12(clockOutTime) + coLabel;
+  const coDist = state.clockOutGps ? geoDistanceTo(state.clockOutGps) : null;
+  // Clocked out while still on site? Don't auto clock back in until they've walked away first
+  if (coDist !== null && coDist <= GEO_REARM_RADIUS_M) geoSetArmed(false);
+  const lastOnSite = state.lastOnSiteAt ? new Date(state.lastOnSiteAt) : null;
+  const detectedLate = !!(opts.auto && lastOnSite && (clockOutTime - lastOnSite) > GEO_LATE_DETECT_MS);
 
   const clockOutPayload = {
     type: 'CLOCK_OUT',
@@ -3628,11 +3717,16 @@ function clockOut() {
     breakDetails: state.breaks,
     jobs: state.jobs.length,
     date: dateStr(clockOutTime),
-    autoClockOut: false,
+    autoClockOut: !!opts.auto,
     clockOutLat: state.clockOutGps ? state.clockOutGps.lat : null,
     clockOutLng: state.clockOutGps ? state.clockOutGps.lng : null,
     clockOutGpsAccuracy: state.clockOutGps ? state.clockOutGps.accuracy : null,
-    clockOutMethod: 'Button',
+    clockOutMethod: coMethod,
+    distanceFromWarehouseM: coDist !== null ? Math.round(coDist) : '',
+    lastOnSiteAt: lastOnSite ? iso(lastOnSite) : '',
+    clockOutGpsNote: detectedLate
+      ? 'CHECK: leaving was only detected when the app was next opened. Last seen on site ' + fmt12(lastOnSite) + ' (' + dateStr(lastOnSite) + ').'
+      : '',
     shiftId: state.shiftId || ''
   };
   sendToSheets('CLOCK_OUT', clockOutPayload);
@@ -3643,7 +3737,7 @@ function clockOut() {
     employeeId:      state.employee.id,
     date:            dateStr(clockOutTime),
     clockIn:         fmt12(new Date(state.clockInTime)),
-    clockOut:        fmt12(clockOutTime),
+    clockOut:        fmt12(clockOutTime) + coLabel,
     clockInISO:      new Date(state.clockInTime).toISOString(),
     totalWorked:     secToHMS(Math.max(0, elapsed)),
     totalWorkedSecs: Math.max(0, elapsed),
@@ -3652,6 +3746,7 @@ function clockOut() {
     jobs:            state.jobs.map(j => ({ address: j.address, time: fmt12(new Date(j.time)) }))
   });
 
+  document.querySelectorAll('.modal-overlay.open').forEach(m => m.classList.remove('open'));
   closeModal('modal-clockout');
   clockOutChime();
   clearState();
@@ -3714,6 +3809,8 @@ function resetApp() {
 //  GOOGLE SHEETS
 // ══════════════════════════════════════════
 function sendToSheets(eventType, data) {
+  // Tag every row so warehouse shifts can be told apart from field shifts in the sheet
+  data = Object.assign({ app: 'Warehouse', warehouse: WAREHOUSE.name }, data);
   if (SHEETS_URL === 'YOUR_GOOGLE_APPS_SCRIPT_URL_HERE') {
     console.log('[Sheets]', eventType, data);
     return;
@@ -3875,13 +3972,12 @@ document.addEventListener('visibilitychange', () => {
 
 // ── Clock-in: one button; a fresh location is required every time ──
 function beginClockIn() {
+  // Manual tap — still only allowed inside the 100 m zone (button is disabled otherwise)
   if (document.getElementById('btn-ci').disabled) return;
-  requireLocation('clock-in').then(fix => {
-    state.clockInFix = fix;
-    clockIn();
-  }).catch(() => {
-    showToast('Location is required to clock in');
-  });
+  if (!geoInClockInZone()) { showToast(`You must be within ${CLOCK_IN_RADIUS_M} m of the warehouse`); return; }
+  state.clockInFix = geoLastFix;
+  state._ciMethod = 'Geofence (tapped)';
+  clockIn();
 }
 
 // ══════════════════════════════════════════
@@ -4131,6 +4227,175 @@ window.addEventListener('load', adminSyncStart);
 document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') setTimeout(adminSync, 1500); });
 
 // ══════════════════════════════════════════
+//  WAREHOUSE GEOFENCE ENGINE
+//  • Within 100 m (with a reasonably accurate fix) → clocked in automatically
+//  • 500 m+ away for 15 s → clocked out automatically
+//  • Manual clock-out still available any time
+//  Runs while the app is open. Phones pause web apps in the background,
+//  so leaving is detected the next time the app is opened if it was closed.
+// ══════════════════════════════════════════
+let geoLastFix = null, geoLastErr = null, geoWatchId = null, geoPollTimer = null;
+let geoOutSince = null, geoOutStreak = 0, geoStarted = false, geoBusy = false, geoAutoOutBusy = false;
+
+function geoDistanceTo(fix) { return siteDistance(parseFloat(fix.lat), parseFloat(fix.lng), WAREHOUSE.lat, WAREHOUSE.lng); }
+function geoIsArmed() { try { return localStorage.getItem(GEO_ARMED_KEY) !== '0'; } catch (e) { return true; } }
+function geoSetArmed(v) { try { localStorage.setItem(GEO_ARMED_KEY, v ? '1' : '0'); } catch (e) {} }
+function geoFresh(fix) { return !!(fix && Date.now() - new Date(fix.ts).getTime() <= GEO_FIX_MAX_AGE_MS); }
+function geoInClockInZone() {
+  const f = geoLastFix;
+  return !!(geoFresh(f) && f.accuracy <= MAX_ACCURACY_CLOCK_IN_M && geoDistanceTo(f) <= CLOCK_IN_RADIUS_M);
+}
+function geoFmt(d) { return d < 1000 ? Math.round(d) + ' m' : (d / 1000).toFixed(d < 10000 ? 1 : 0) + ' km'; }
+function geoFromPos(pos) {
+  return { lat: pos.coords.latitude.toFixed(6), lng: pos.coords.longitude.toFixed(6), accuracy: Math.round(pos.coords.accuracy), ts: new Date().toISOString() };
+}
+function geoOnboardingOpen() {
+  const vis = el => el && !el.classList.contains('hidden') && getComputedStyle(el).display !== 'none';
+  return vis(document.getElementById('modal-tnc')) || vis(document.getElementById('modal-home-screen'));
+}
+
+function geoStart() {
+  if (geoStarted) return;
+  geoStarted = true;
+  document.getElementById('geo-name').textContent = WAREHOUSE.name;
+  document.getElementById('geo-addr').textContent = WAREHOUSE.address;
+  const dest = WAREHOUSE.lat + ',' + WAREHOUSE.lng;
+  document.getElementById('geo-dir-google').href = 'https://www.google.com/maps/dir/?api=1&destination=' + dest + '&travelmode=driving';
+  document.getElementById('geo-dir-apple').href = 'https://maps.apple.com/?daddr=' + dest + '&dirflg=d&q=' + encodeURIComponent(WAREHOUSE.name);
+  if (!navigator.geolocation) { geoHandleError({ code: 0 }); return; }
+  geoAttachWatch();
+  geoPollTimer = setInterval(geoPoll, GEO_POLL_MS);
+  geoPoll();
+}
+
+function geoAttachWatch() {
+  if (geoWatchId !== null || !navigator.geolocation) return;
+  try {
+    geoWatchId = navigator.geolocation.watchPosition(
+      p => geoHandleFix(geoFromPos(p)),
+      e => { if (e && e.code === 1 && geoWatchId !== null) { navigator.geolocation.clearWatch(geoWatchId); geoWatchId = null; } geoHandleError(e); },
+      { enableHighAccuracy: true, maximumAge: 5000, timeout: 30000 }
+    );
+  } catch (e) {}
+}
+
+function geoPoll() {
+  if (geoBusy || !navigator.geolocation || document.visibilityState === 'hidden') return;
+  geoBusy = true;
+  navigator.geolocation.getCurrentPosition(
+    p => { geoBusy = false; geoHandleFix(geoFromPos(p)); },
+    e => { geoBusy = false; geoHandleError(e); },
+    { enableHighAccuracy: true, timeout: 15000, maximumAge: 10000 }
+  );
+}
+
+function geoHandleFix(fix) {
+  geoLastFix = fix; geoLastErr = null;
+  state.liveGps = { lat: fix.lat, lng: fix.lng, accuracy: fix.accuracy, ts: fix.ts };
+  const d = geoDistanceTo(fix);
+  if (d > GEO_REARM_RADIUS_M && fix.accuracy <= MAX_ACCURACY_CLOCK_IN_M) geoSetArmed(true);
+
+  const onShift = !!(state.clockInTime && state.screen === 'working');
+  if (onShift) {
+    if (d < CLOCK_OUT_RADIUS_M) {
+      geoOutSince = null;
+      state.lastOnSiteAt = fix.ts;
+      try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch (e) {}
+    } else if (fix.accuracy <= MAX_ACCURACY_CLOCK_OUT_M) {
+      if (!geoOutSince) geoOutSince = Date.now();
+      if (Date.now() - geoOutSince >= GEO_OUT_CONFIRM_MS) { geoAutoClockOut(fix, d); return; }
+    }
+    geoRenderWorking(d);
+  } else {
+    geoRenderClockIn();
+    if (state.screen === 'clockin') checkReady();      // refreshes button + triggers auto clock-in
+    else if (state.screen === 'clockedout') geoMaybeAutoClockIn();
+  }
+}
+
+function geoHandleError(err) {
+  geoLastErr = err || { code: 2 };
+  if (state.clockInTime && state.screen === 'working') { geoRenderWorking(null); return; }
+  geoRenderClockIn();
+  if (state.screen === 'clockin') checkReady();
+}
+
+function geoMaybeAutoClockIn() {
+  if (state.clockInTime && state.screen === 'working') return;
+  if (state.screen !== 'clockin' && state.screen !== 'clockedout') return;
+  if (!geoInClockInZone() || !geoIsArmed() || geoOnboardingOpen()) return;
+  if (state.screen === 'clockedout') { resetApp(); return; }   // resetApp → checkReady → back here on the clock-in screen
+  const creds = state._savedCreds;
+  const n = creds ? creds.name : document.getElementById('emp-name').value.trim();
+  const i = creds ? creds.id : document.getElementById('emp-id').value.trim();
+  if (!n || !i) return;
+  state.clockInFix = geoLastFix;
+  state._ciMethod = 'Geofence';
+  clockIn();
+}
+
+function geoAutoClockOut(fix, d) {
+  if (geoAutoOutBusy || !(state.clockInTime && state.screen === 'working')) return;
+  geoAutoOutBusy = true;
+  geoOutSince = null;
+  try {
+    clockOut({ fix: fix, auto: true, method: 'Geofence (left ' + CLOCK_OUT_RADIUS_M + ' m)', label: 'left warehouse' });
+    showToast('You left the warehouse area — clocked out');
+  } finally { geoAutoOutBusy = false; }
+}
+
+function geoRenderClockIn() {
+  const card = document.getElementById('geo-card');
+  const distEl = document.getElementById('geo-dist');
+  const st = document.getElementById('geo-status');
+  const bar = document.getElementById('geo-bar-fill');
+  if (!card) return;
+  const setSt = (msg, kind) => { st.className = 'geo-status' + (kind ? ' ' + kind : ''); st.innerHTML = (kind ? '' : '<span class="loc-spin"></span>') + msg; };
+  const f = geoLastFix;
+  const dir = document.getElementById('geo-dir');
+  // Directions only when we know they're off site (not in the 100 m zone)
+  if (dir) dir.hidden = !(geoFresh(f) && geoDistanceTo(f) > CLOCK_IN_RADIUS_M);
+  if (!geoFresh(f)) {
+    card.classList.remove('inside');
+    distEl.textContent = '—'; bar.style.width = '0%';
+    if (geoLastErr && geoLastErr.code === 1) setSt('Location is turned off. Allow location for this app in your phone settings — you can\'t clock in without it.', 'err');
+    else if (geoLastErr && geoLastErr.code === 0) setSt('This device can\'t share its location, so it can\'t be used to clock in.', 'err');
+    else if (geoLastErr) setSt('Can\'t get your location — trying again…', '');
+    else setSt('Checking your location…', '');
+    return;
+  }
+  const d = geoDistanceTo(f);
+  const inZone = geoInClockInZone();
+  card.classList.toggle('inside', inZone);
+  distEl.textContent = geoFmt(d);
+  bar.style.width = (inZone ? 100 : Math.max(3, Math.min(97, 100 * (1 - (d - CLOCK_IN_RADIUS_M) / 2000)))) + '%';
+  const creds = state._savedCreds;
+  const hasDetails = creds || (document.getElementById('emp-name').value.trim() && document.getElementById('emp-id').value.trim());
+  if (d <= CLOCK_IN_RADIUS_M && f.accuracy > MAX_ACCURACY_CLOCK_IN_M) setSt(`GPS is too weak right now (±${f.accuracy} m). Step near a door or window for a moment.`, '');
+  else if (inZone && !geoIsArmed()) setSt('You clocked out here. Tap Clock in to start a new shift.', 'ok');
+  else if (inZone && !hasDetails) setSt('You\'re at the warehouse — enter your name and ID to clock in.', 'ok');
+  else if (inZone) setSt('You\'re at the warehouse — clocking you in…', 'ok');
+  else { st.className = 'geo-status'; st.textContent = `Away from the warehouse · clock-in unlocks within ${CLOCK_IN_RADIUS_M} m`; }
+}
+
+function geoRenderWorking(d) {
+  const box = document.getElementById('pw-geo'), txt = document.getElementById('pw-geo-text');
+  if (!box) return;
+  if (d === null || d === undefined) {
+    box.className = 'pw-geo unknown';
+    txt.textContent = geoLastErr && geoLastErr.code === 1 ? 'Location is off — turn it back on to stay clocked in correctly' : 'Checking your location…';
+    return;
+  }
+  if (d <= CLOCK_IN_RADIUS_M) { box.className = 'pw-geo'; txt.textContent = 'At the warehouse · ' + geoFmt(d); }
+  else if (d < CLOCK_OUT_RADIUS_M) { box.className = 'pw-geo away'; txt.textContent = geoFmt(d) + ' from the warehouse · you\'re clocked out automatically at ' + CLOCK_OUT_RADIUS_M + ' m'; }
+  else { box.className = 'pw-geo away'; txt.textContent = 'Left the warehouse area · clocking you out…'; }
+}
+
+document.addEventListener('visibilitychange', () => {
+  if (document.visibilityState === 'visible' && geoStarted) { geoAttachWatch(); setTimeout(geoPoll, 300); }
+});
+
+// ══════════════════════════════════════════
 //  MODAL HELPERS
 // ══════════════════════════════════════════
 function openModal(id) { document.getElementById(id).classList.add('open'); }
@@ -4271,10 +4536,10 @@ function closeMenu() {
 // ══════════════════════════════════════════
 //  TIMESHEET STORAGE
 //  Each completed shift is saved to localStorage
-//  under key 'pi_timesheets' as an array.
+//  under key 'piwh_timesheets' as an array.
 //  Entries older than 10 days are purged on load.
 // ══════════════════════════════════════════
-const TS_STORAGE_KEY = 'pi_timesheets';
+const TS_STORAGE_KEY = 'piwh_timesheets';
 const TS_MAX_AGE_MS  = 365 * 24 * 60 * 60 * 1000; // 1 year
 
 function loadTimesheets() {
@@ -4553,26 +4818,26 @@ function exportPDF(shifts) {
   * { margin:0; padding:0; box-sizing:border-box; }
   body { font-family: 'Segoe UI', Arial, sans-serif; background:#fff; color:#1a1a2e; padding: 32px; }
   .header { display:flex; justify-content:space-between; align-items:flex-start; margin-bottom:28px; padding-bottom:18px; border-bottom:2px solid #d8b65a; }
-  .logo { font-size:22px; font-weight:900; color:#0a1628; letter-spacing:-0.5px; }
+  .logo { font-size:22px; font-weight:900; color:#000000; letter-spacing:-0.5px; }
   .logo span { color:#d8b65a; }
   .header-right { text-align:right; font-size:12px; color:#666; }
   .emp-block { background:#f8f6f0; border-left:4px solid #d8b65a; padding:14px 18px; border-radius:0 8px 8px 0; margin-bottom:24px; }
-  .emp-block h2 { font-size:18px; color:#0a1628; margin-bottom:4px; }
+  .emp-block h2 { font-size:18px; color:#000000; margin-bottom:4px; }
   .emp-block p { font-size:13px; color:#666; }
   table { width:100%; border-collapse:collapse; font-size:13px; }
-  thead tr { background:#0a1628; color:#d8b65a; }
+  thead tr { background:#000000; color:#d8b65a; }
   thead th { padding:10px 12px; text-align:left; font-weight:600; letter-spacing:0.3px; }
   tbody tr:nth-child(even) { background:#f9f9f9; }
   tbody tr:hover { background:#fef9ee; }
   td { padding:10px 12px; vertical-align:top; border-bottom:1px solid #eee; color:#333; }
-  .total-row td { font-weight:700; background:#0a1628; color:#d8b65a; border:none; }
+  .total-row td { font-weight:700; background:#000000; color:#d8b65a; border:none; }
   .footer { margin-top:28px; font-size:11px; color:#aaa; text-align:center; border-top:1px solid #eee; padding-top:14px; }
   @media print { body { padding:16px; } }
 </style>
 </head><body>
 <div class="header">
   <div>
-    <div class="logo" style="display:flex;align-items:center;gap:10px;"><svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><rect width="30" height="30" rx="7.1" fill="#16213f"/><svg x="4.3" y="4.3" width="21.4" height="21.4" viewBox="0 0 180 180"><path d="M90 40 A50 50 0 1 1 46.7 65" fill="none" stroke="#d8b65a" stroke-width="16" stroke-linecap="round"/><circle cx="90" cy="90" r="11" fill="#eef1f7"/></svg></svg><span style="color:inherit;">Employee <span>Portal</span></span></div>
+    <div class="logo" style="display:flex;align-items:center;gap:10px;"><svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><rect width="30" height="30" rx="7.1" fill="#111111"/><svg x="4.3" y="4.3" width="21.4" height="21.4" viewBox="0 0 180 180"><path d="M90 40 A50 50 0 1 1 46.7 65" fill="none" stroke="#d8b65a" stroke-width="16" stroke-linecap="round"/><circle cx="90" cy="90" r="11" fill="#eef1f7"/></svg></svg><span style="color:inherit;">Employee <span>Portal</span></span></div>
     <div style="font-size:11px;color:#888;margin-top:4px;">Employee Timesheet — ${periodLabel}</div>
   </div>
   <div class="header-right">
@@ -4689,10 +4954,10 @@ function shareTimesheetWhatsApp(app) {
 //       b) There are unread inbox messages.
 //  2. The flash + dot stop the moment the item is clicked (opened).
 //  3. "What's New" disappears from the menu after 3 total opens
-//     (click count stored in localStorage as 'pi_wn_click_count').
+//     (click count stored in localStorage as 'piwh_wn_click_count').
 //  4. It reappears ONLY when a brand-new update id or new inbox
 //     message id is added that wasn't present when it disappeared
-//     (tracked via 'pi_wn_hidden_at_state' snapshot in localStorage).
+//     (tracked via 'piwh_wn_hidden_at_state' snapshot in localStorage).
 //     When it reappears the click counter resets to 0.
 //
 //  TO ADD A NEW UPDATE: append an entry to APP_UPDATES with a
@@ -4845,19 +5110,30 @@ const APP_UPDATES = [
     id: 'update-017',
     version: 'v2.2.0',
     title: 'Linked With Your Manager',
-    isNew: true,
+    isNew: false,
     features: [
       { icon: '🔗', text: 'If you forget to clock in or out, your manager can do it for you — the app updates by itself', badge: true },
       { icon: '🕘', text: 'If your manager corrects your start time, your shift timer updates to match', badge: true },
       { icon: '🔕', text: 'No more check-in pop-ups during your shift' },
     ]
+  },
+  {
+    id: 'update-wh-001',
+    version: 'v2.2.0-W',
+    title: 'Warehouse Clock-In 🏭',
+    isNew: true,
+    features: [
+      { icon: '📍', text: 'Clocked in automatically when you\'re within 100 m of the warehouse', badge: true },
+      { icon: '🚶', text: 'Clocked out automatically when you go more than 500 m away — or tap Clock out yourself', badge: true },
+      { icon: '⬛', text: 'New black theme so you can tell the warehouse app apart from the field app' },
+    ]
   }
 ];
 
 // ── Storage keys ──────────────────────────
-const WN_SEEN_KEY       = 'pi_whats_new_seen';      // array of seen update ids
-const WN_CLICK_KEY      = 'pi_wn_click_count';       // number of times opened
-const WN_HIDDEN_KEY     = 'pi_wn_hidden_at_state';   // snapshot of ids present when hidden
+const WN_SEEN_KEY       = 'piwh_whats_new_seen';      // array of seen update ids
+const WN_CLICK_KEY      = 'piwh_wn_click_count';       // number of times opened
+const WN_HIDDEN_KEY     = 'piwh_wn_hidden_at_state';   // snapshot of ids present when hidden
 const WN_MAX_CLICKS     = 3;
 
 // Migration: if user has seen update-002 but NOT update-003, remove update-003 from seen
@@ -5077,10 +5353,10 @@ function renderWhatsNew() {
 // ══════════════════════════════════════════
 //  INBOX
 //  Messages stored in localStorage under
-//  'pi_inbox_messages'. Unread count shown
+//  'piwh_inbox_messages'. Unread count shown
 //  as badge on the hamburger menu item.
 // ══════════════════════════════════════════
-const INBOX_KEY = 'pi_inbox_messages';
+const INBOX_KEY = 'piwh_inbox_messages';
 
 // Default/seed messages shown to all employees
 const SEED_MESSAGES = [
@@ -5606,8 +5882,8 @@ if('serviceWorker' in navigator){
         nw.addEventListener('statechange',()=>{
           if(nw.state==='installed'&&navigator.serviceWorker.controller){
             const b=document.createElement('div');
-            b.style.cssText='position:fixed;top:0;left:0;right:0;z-index:9999;background:var(--gold);color:#0a1628;padding:12px 16px;display:flex;align-items:center;justify-content:space-between;font-family:IBM Plex Sans,sans-serif;font-size:14px;font-weight:600;box-shadow:0 2px 12px rgba(0,0,0,.3)';
-            b.innerHTML='<span>\uD83D\uDD04 New version available!</span><button onclick="window.location.reload()" style="background:#0a1628;color:#d8b65a;border:none;border-radius:8px;padding:6px 14px;font-size:13px;font-weight:700;cursor:pointer">Update Now</button>';
+            b.style.cssText='position:fixed;top:0;left:0;right:0;z-index:9999;background:var(--gold);color:#000000;padding:12px 16px;display:flex;align-items:center;justify-content:space-between;font-family:IBM Plex Sans,sans-serif;font-size:14px;font-weight:600;box-shadow:0 2px 12px rgba(0,0,0,.3)';
+            b.innerHTML='<span>\uD83D\uDD04 New version available!</span><button onclick="window.location.reload()" style="background:#000000;color:#d8b65a;border:none;border-radius:8px;padding:6px 14px;font-size:13px;font-weight:700;cursor:pointer">Update Now</button>';
             document.body.prepend(b);
           }
         });
@@ -5625,7 +5901,7 @@ if('serviceWorker' in navigator){
 //  - Shows next 7 days grouped by date
 //  - Pulls live from Google Sheets
 // ══════════════════════════════════════════
-const JFD_NAME_KEY = 'pi_jfd_name';
+const JFD_NAME_KEY = 'piwh_jfd_name';
 
 function openJobsForDay() {
   document.getElementById('modal-jobs-day').classList.add('open');
@@ -5837,14 +6113,14 @@ function offsetDateStr(days) {
 
 <!-- Menu Password Overlay -->
 <div id="menu-password-overlay" style="display:none;position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,0.75);z-index:9999;align-items:center;justify-content:center;">
-  <div style="background:var(--navy,#151e2d);border:1px solid rgba(216,182,90,0.3);border-radius:18px;padding:32px 28px;width:min(320px,90vw);box-shadow:0 8px 40px rgba(0,0,0,0.5);">
+  <div style="background:var(--navy,#111111);border:1px solid rgba(216,182,90,0.3);border-radius:18px;padding:32px 28px;width:min(320px,90vw);box-shadow:0 8px 40px rgba(0,0,0,0.5);">
     <div style="font-size:20px;font-weight:700;color:var(--white,#fff);margin-bottom:8px;text-align:center;">Access Required</div>
-    <div style="font-size:13px;color:rgba(163,172,194,0.7);text-align:center;margin-bottom:22px;">Enter your access code to continue</div>
+    <div style="font-size:13px;color:rgba(163,163,163,0.7);text-align:center;margin-bottom:22px;">Enter your access code to continue</div>
     <input id="menu-password-input" type="password" autocomplete="off" placeholder="Access code" onkeydown="if(event.key==='Enter')submitMenuPassword();"
       style="width:100%;box-sizing:border-box;padding:12px 14px;border-radius:10px;border:1px solid rgba(216,182,90,0.35);background:rgba(255,255,255,0.06);color:#fff;font-size:16px;outline:none;letter-spacing:3px;margin-bottom:10px;" />
     <div id="menu-password-error" style="display:none;color:#ef6461;font-size:12px;text-align:center;margin-bottom:10px;">Incorrect access code. Please try again.</div>
     <button onclick="submitMenuPassword()" style="width:100%;padding:13px;border-radius:10px;background:var(--gold);border:none;color:#fff;font-size:15px;font-weight:700;cursor:pointer;margin-bottom:10px;">Unlock</button>
-    <button onclick="cancelMenuPassword()" style="width:100%;padding:11px;border-radius:10px;background:transparent;border:1px solid rgba(163,172,194,0.25);color:rgba(163,172,194,0.7);font-size:14px;cursor:pointer;">Cancel</button>
+    <button onclick="cancelMenuPassword()" style="width:100%;padding:11px;border-radius:10px;background:transparent;border:1px solid rgba(163,163,163,0.25);color:rgba(163,163,163,0.7);font-size:14px;cursor:pointer;">Cancel</button>
   </div>
 </div>
 
